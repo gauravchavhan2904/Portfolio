@@ -13,14 +13,14 @@ const projects = [
     description:
       "A web-based analyzer that visualizes user behavior, sentiment trends, and activity insights from exported WhatsApp chats.",
     tech: ["Python", "Pandas", "Matplotlib"],
-    link: "#",
+    link: "https://gaurav-whatsapp-chat-analyzer.streamlit.app/",
   },
   {
     title: "Movie Recommender System",
     description:
       "Content-based recommendation engine that suggests movies using cosine similarity and NLP-based feature extraction.",
     tech: ["Python", "Streamlit", "Scikit-learn"],
-    link: "#",
+    link: "https://movierecommender-i56dhp8asqyxmqz925hqkr.streamlit.app/",
   },
   {
     title: "Sentiment Analysis",

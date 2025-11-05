@@ -113,7 +113,7 @@ export default function Contact() {
                 <FaEnvelope className="text-purple-400 text-xl" />
                 <div>
                   <h4 className="font-semibold">Email</h4>
-                  <p className="text-gray-400">your.email@example.com</p>
+                  <p className="text-gray-400">gauravchavhan2904@gmail.com</p>
                 </div>
               </div>
 
@@ -121,7 +121,7 @@ export default function Contact() {
                 <FaPhoneAlt className="text-purple-400 text-xl" />
                 <div>
                   <h4 className="font-semibold">Phone</h4>
-                  <p className="text-gray-400">+91 98765 43210</p>
+                  <p className="text-gray-400">+91 9529741740</p>
                 </div>
               </div>
 
@@ -129,7 +129,7 @@ export default function Contact() {
                 <FaMapMarkerAlt className="text-purple-400 text-xl" />
                 <div>
                   <h4 className="font-semibold">Location</h4>
-                  <p className="text-gray-400">Nagpur, India</p>
+                  <p className="text-gray-400">Nanded, India</p>
                 </div>
               </div>
             </div>

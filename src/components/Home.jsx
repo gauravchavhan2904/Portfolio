@@ -58,7 +58,7 @@ export default function Home() {
         {/* Social Links */}
         <div className="flex justify-center gap-6 text-2xl text-white">
           <a
-            href="https://github.com/yourusername"
+            href="https://github.com/gauravchavhan2904"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-pink-400 transition"
@@ -66,7 +66,7 @@ export default function Home() {
             <FaGithub />
           </a>
           <a
-            href="https://linkedin.com/in/yourusername"
+            href="https://linkedin.com/in/gauravchavhan2904"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-pink-400 transition"
@@ -74,7 +74,7 @@ export default function Home() {
             <FaLinkedin />
           </a>
           <a
-            href="mailto:your.email@example.com"
+            href="mailto:gauravchavhan2904.com"
             className="hover:text-pink-400 transition"
           >
             <FaEnvelope />
